@@ -20,12 +20,12 @@
 - AxCrypt
 - RDP
 - Windows and Linux OS VM
-- 
 
 <h2>Analysis Results</h2>
 
 <p>
-<img width="959" height="435" alt="image" src="https://github.com/user-attachments/assets/bbff32bd-b553-478d-9c01-1c918dec0a01" />
+<img width="978" height="523" alt="image" src="https://github.com/user-attachments/assets/e5573ed4-e6fa-4cab-9b5c-bc79253b3479" />
+
 
 </p>
 <p>
