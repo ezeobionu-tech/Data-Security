@@ -21,19 +21,22 @@
 - RDP
 - Windows and Linux OS VM
 
-<h2>Analysis Results</h2>
+<h2>Screenshots</h2>
 
 <p>
 <img width="978" height="523" alt="image" src="https://github.com/user-attachments/assets/e5573ed4-e6fa-4cab-9b5c-bc79253b3479" />
 
-
 </p>
 <p>
-Analysis of MySQL protocol captured using Wireshark
+A text file successfully embedded inside an image file using OpenStego 
 </p>
 <br />
 
-
-Network scanning using Nmap in a virtual lab network
+<p>
+<img width="724" height="504" alt="image" src="https://github.com/user-attachments/assets/99e77728-774d-417b-b248-22594ff64ca7" />
+  
+</p>
+<p> 
+A text message hidden inside an image file using QuickStego
 </p>
 <br />
