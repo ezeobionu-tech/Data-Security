@@ -1,6 +1,6 @@
 # Data-Security
 <p align="center">
-<img width="1900" height="960" alt="image" src="https://github.com/user-attachments/assets/49442dc5-5164-4ad6-94bb-1e54542800da" />
+<img width="1900" height="1200" alt="image" src="https://github.com/user-attachments/assets/49442dc5-5164-4ad6-94bb-1e54542800da" />
 
 
 </p>
